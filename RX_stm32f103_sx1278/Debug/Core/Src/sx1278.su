@@ -1,0 +1,4 @@
+../Core/Src/sx1278.c:10:9:SX1278_Read	32	static
+../Core/Src/sx1278.c:26:6:SX1278_Write	24	static
+../Core/Src/sx1278.c:39:6:SX1278_RxInit	8	static
+../Core/Src/sx1278.c:61:9:SX1278_Receive	32	static

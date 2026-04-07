@@ -1,0 +1,4 @@
+../Core/Src/sx1278.c:10:9:SX1278_Read	1
+../Core/Src/sx1278.c:26:6:SX1278_Write	1
+../Core/Src/sx1278.c:39:6:SX1278_RxInit	1
+../Core/Src/sx1278.c:61:9:SX1278_Receive	3
